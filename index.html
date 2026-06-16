@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>BONU OS — Portfolio Operating System</title>
+<meta name="description" content="Portfolio OS of Bonu Sai Chandra Mouli — Software Engineer, Python Developer, Backend Engineer">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ═══ BOOT SCREEN ═══ -->
+<div id="boot-screen">
+  <div class="boot-logo">▓▓ BONU OS v1.0 ▓▓</div>
+  <div class="boot-line"><span>⟩</span> Initializing BONU OS...<span class="check">✓</span></div>
+  <div class="boot-line"><span>⟩</span> Loading Profile...<span class="check">✓</span></div>
+  <div class="boot-line"><span>⟩</span> Loading Projects...<span class="check">✓</span></div>
+  <div class="boot-line"><span>⟩</span> Loading Achievements...<span class="check">✓</span></div>
+  <div class="boot-line"><span>⟩</span> Mounting Certificates...<span class="check">✓</span></div>
+  <div class="boot-progress"><div class="boot-progress-fill"></div></div>
+  <div class="boot-access">▸ ACCESS GRANTED</div>
+</div>
+
+<!-- ═══ PORTFOLIO OS ═══ -->
+<div id="portfolio-os">
+<canvas id="particle-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="nav-panel">
+  <div class="nav-logo">BONU<br>OS</div>
+  <div class="nav-item active" data-section="home"><span class="nav-icon">⌂</span><span class="nav-label">Home</span></div>
+  <div class="nav-item" data-section="about"><span class="nav-icon">👤</span><span class="nav-label">About</span></div>
+  <div class="nav-item" data-section="skills"><span class="nav-icon">⚡</span><span class="nav-label">Skills</span></div>
+  <div class="nav-item" data-section="projects"><span class="nav-icon">🚀</span><span class="nav-label">Projects</span></div>
+  <div class="nav-item" data-section="achievements"><span class="nav-icon">🏆</span><span class="nav-label">Awards</span></div>
+  <div class="nav-item" data-section="certs"><span class="nav-icon">📜</span><span class="nav-label">Certs</span></div>
+  <div class="nav-item" data-section="coding"><span class="nav-icon">💻</span><span class="nav-label">Code</span></div>
+  <div class="nav-item" data-section="resume"><span class="nav-icon">📄</span><span class="nav-label">Resume</span></div>
+  <div class="nav-item" data-section="contact"><span class="nav-icon">📞</span><span class="nav-label">Contact</span></div>
+</nav>
+
+<!-- ═══ MAIN CONTENT ═══ -->
+<main id="main-content">
+
+<!-- HOME -->
+<section id="section-home" class="os-section">
+<div class="hero-container">
+  <div class="profile-photo-wrapper anim-item">
+    <div class="profile-photo-ring"></div>
+    <img src="PROFILE PHOTO.png" alt="Bonu Sai Chandra Mouli" class="profile-photo">
+  </div>
+  <h1 class="hero-name anim-item">BONU SAI CHANDRA MOULI</h1>
+  <p class="hero-subtitle anim-item">Software Engineer</p>
+  <div class="typing-wrapper anim-item">
+    <span>» </span><span id="typing-text"></span><span class="typing-cursor"></span>
+  </div>
+  <div class="hero-counters anim-item">
+    <div class="counter-box"><div class="counter-value" data-target="4" data-suffix="+">0</div><div class="counter-label">Projects</div></div>
+    <div class="counter-box"><div class="counter-value" data-target="201" data-suffix="">0</div><div class="counter-label">Global Rank</div></div>
+    <div class="counter-box"><div class="counter-value" data-target="2" data-suffix="+">0</div><div class="counter-label">Internships</div></div>
+    <div class="counter-box"><div class="counter-value" data-target="82.46" data-suffix="%">0</div><div class="counter-label">BTech</div></div>
+  </div>
+  <div class="hero-cta anim-item">
+    <button class="btn-glass btn-primary btn-magnetic" onclick="document.querySelector('[data-section=projects]').click()">🚀 Explore Projects</button>
+    <a href="BONU SAI CHANDRA MOULI RESUME.pdf" download class="btn-glass btn-magnetic">📄 Download Resume</a>
+    <button class="btn-glass btn-magnetic" onclick="document.querySelector('[data-section=contact]').click()">💼 Hire Me</button>
+  </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="section-about" class="os-section">
+<div class="about-container">
+  <h2 class="section-heading anim-item">WHO AM I?</h2>
+  <p class="section-subtext anim-item">Computer Science Graduate with hands-on experience building real-world software solutions. Recognized globally with Rank 201 in TCS CodeVita Season 13. Passionate about developing impactful technology solutions.</p>
+  <div class="spec-tags anim-item">
+    <span class="spec-tag">Python</span><span class="spec-tag">Django</span><span class="spec-tag">REST APIs</span>
+    <span class="spec-tag">MySQL</span><span class="spec-tag">Backend Engineering</span><span class="spec-tag">DRF</span>
+  </div>
+  <div class="timeline anim-item">
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2022</div><div class="timeline-text">Started B.Tech CSE — Lendi Institute of Engineering</div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2024</div><div class="timeline-text">AWS Cloud Virtual Internship — AICTE</div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2025</div><div class="timeline-text">Python Full Stack Development — EduSkills Academy</div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2026</div><div class="timeline-text">Graduated B.Tech CSE</div><div class="timeline-badge">82.46%</div></div>
+  </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="section-skills" class="os-section">
+<div class="skills-container">
+  <h2 class="section-heading anim-item">TECH ARSENAL</h2>
+  <p class="section-subtext anim-item">Technologies I work with daily to build scalable backend systems</p>
+  <div class="skills-grid">
+    <div class="skill-card tilt-card anim-item"><div class="skill-card-title">⚙️ Backend</div><div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">Django</span><span class="skill-tag">DRF</span><span class="skill-tag">REST APIs</span><span class="skill-tag">JWT</span></div></div>
+    <div class="skill-card tilt-card anim-item"><div class="skill-card-title">🗄️ Database</div><div class="skill-tags"><span class="skill-tag">MySQL</span><span class="skill-tag">SQLite</span><span class="skill-tag">SQL</span></div></div>
+    <div class="skill-card tilt-card anim-item"><div class="skill-card-title">🛠️ Tools</div><div class="skill-tags"><span class="skill-tag">Git</span><span class="skill-tag">GitHub</span><span class="skill-tag">Postman</span><span class="skill-tag">VS Code</span><span class="skill-tag">Linux</span></div></div>
+    <div class="skill-card tilt-card anim-item"><div class="skill-card-title">🎨 Frontend</div><div class="skill-tags"><span class="skill-tag">HTML5</span><span class="skill-tag">CSS3</span></div></div>
+  </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="section-projects" class="os-section">
+<div class="projects-container">
+  <h2 class="section-heading anim-item">PROJECTS</h2>
+  <div class="projects-grid">
+    <div class="project-card tilt-card anim-item" data-project="1">
+      <div class="project-card-badge">Flagship</div>
+      <h3>CareerPilot Pro</h3>
+      <p>AI-powered career guidance platform with resume analysis, skill gap detection, and personalized roadmaps.</p>
+      <div class="project-tech"><span>Python</span><span>Django</span><span>REST API</span><span>MySQL</span></div>
+    </div>
+    <div class="project-card tilt-card anim-item" data-project="2">
+      <div class="project-card-badge">Backend System</div>
+      <h3>Placement Eligibility System</h3>
+      <p>Automated shortlisting for 500+ students with JWT auth and RBAC.</p>
+      <div class="project-tech"><span>Django</span><span>DRF</span><span>JWT</span><span>MySQL</span></div>
+      <div class="project-metrics"><div class="metric"><div class="metric-value">70%</div><div class="metric-label">Less Manual Work</div></div><div class="metric"><div class="metric-value">90%</div><div class="metric-label">Accuracy</div></div></div>
+    </div>
+    <div class="project-card tilt-card anim-item" data-project="3">
+      <div class="project-card-badge">Full Stack</div>
+      <h3>Hospital Management</h3>
+      <p>End-to-end healthcare workflows with role-based access across departments.</p>
+      <div class="project-tech"><span>Django</span><span>DRF</span><span>MySQL</span><span>HTML/CSS</span></div>
+    </div>
+    <div class="project-card tilt-card anim-item" data-project="4">
+      <div class="project-card-badge">ML Project</div>
+      <h3>Heart Failure Prediction</h3>
+      <p>Machine learning model for clinical heart failure risk prediction.</p>
+      <div class="project-tech"><span>Python</span><span>Scikit-Learn</span><span>FastAPI</span><span>React</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="section-achievements" class="os-section">
+<div class="achievements-container">
+  <h2 class="section-heading anim-item">ACHIEVEMENTS</h2>
+  <div class="trophy-icon anim-item">🏆</div>
+  <div class="achieve-card anim-item">
+    <h3>TCS CodeVita Season 13</h3>
+    <p style="color:var(--text2);font-size:.8rem">Global Coding Competition — 100,000+ Participants</p>
+    <div class="achieve-rank">
+      <div><div class="achieve-counter" data-target="721" data-suffix="">0</div><div class="metric-label">Round 1 Rank</div></div>
+      <div><div class="achieve-counter" data-target="201" data-suffix="">0</div><div class="metric-label">Round 2 Rank</div></div>
+    </div>
+    <div style="margin-top:1rem;display:flex;gap:.6rem;justify-content:center">
+      <button class="btn-glass btn-primary" onclick="document.getElementById('achieve-cert-modal').classList.add('active')">👁️ View Certificate</button>
+      <a href="TCS_CodeVita_Season13_saichandramouli.pdf" download class="btn-glass">📥 Download</a>
+    </div>
+  </div>
+  <div class="extra-activities anim-item">
+    <h4 style="color:var(--text2);font-size:.75rem;margin-bottom:.5rem;text-transform:uppercase;letter-spacing:1px">Extracurricular</h4>
+    <div class="extra-item"><span>🎖️</span><span>National Cadet Corps (NCC) — 2 years leadership training</span></div>
+    <div class="extra-item"><span>🎨</span><span>State-Level Painting Competition — Top competitor</span></div>
+    <div class="extra-item"><span>🧘</span><span>State-Level Yoga Championship — Institutional representative</span></div>
+  </div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="section-certs" class="os-section">
+<div class="certs-container">
+  <h2 class="section-heading anim-item">CERTIFICATION VAULT</h2>
+  <div class="certs-grid">
+    <div class="cert-card tilt-card anim-item" data-title="Python Essentials 2" data-issuer="Cisco Networking Academy" data-date="June 2026" data-file="TCS CODE VITA.pdf">
+      <div class="cert-icon">🐍</div><h4>Python Essentials 2</h4><p>Cisco Networking Academy</p><div class="cert-date">June 2026</div>
+    </div>
+    <div class="cert-card tilt-card anim-item" data-title="Python 101 for Data Science" data-issuer="IBM Cognitive Class" data-date="2025" data-file="python for data science certificate IBM.pdf">
+      <div class="cert-icon">📊</div><h4>Python 101 — Data Science</h4><p>IBM Cognitive Class</p><div class="cert-date">2025</div>
+    </div>
+    <div class="cert-card tilt-card anim-item" data-title="AI Tools Workshop" data-issuer="Workshop Certificate" data-date="June 2026" data-file="Certificate.pdf">
+      <div class="cert-icon">🤖</div><h4>AI Tools Workshop</h4><p>Workshop Certificate</p><div class="cert-date">June 2026</div>
+    </div>
+    <div class="cert-card tilt-card anim-item" data-title="Python Fullstack Internship" data-issuer="EduSkills Academy, AICTE" data-date="March 2026" data-file="Python Fullstack Developer Virtual Internship (1).pdf">
+      <div class="cert-icon">🎓</div><h4>Python Fullstack Internship</h4><p>EduSkills Academy, AICTE</p><div class="cert-date">March 2026</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CODING -->
+<section id="section-coding" class="os-section">
+<div class="coding-container">
+  <h2 class="section-heading anim-item">CODING PROFILE</h2>
+  <div class="github-card anim-item">
+    <h3>💻 GitHub</h3>
+    <a href="https://github.com/SAIMOULIs" target="_blank">github.com/SAIMOULIs</a>
+    <div class="lang-bars">
+      <div class="lang-bar"><span class="lang-name">Python</span><div class="lang-fill-wrap"><div class="lang-fill" style="width:90%;background:var(--cyan)"></div></div></div>
+      <div class="lang-bar"><span class="lang-name">HTML/CSS</span><div class="lang-fill-wrap"><div class="lang-fill" style="width:60%;background:var(--purple)"></div></div></div>
+      <div class="lang-bar"><span class="lang-name">JavaScript</span><div class="lang-fill-wrap"><div class="lang-fill" style="width:40%;background:var(--green)"></div></div></div>
+      <div class="lang-bar"><span class="lang-name">SQL</span><div class="lang-fill-wrap"><div class="lang-fill" style="width:55%;background:var(--gold)"></div></div></div>
+    </div>
+    <div class="contrib-grid" id="contrib-grid"></div>
+  </div>
+</div>
+</section>
+
+<!-- RESUME -->
+<section id="section-resume" class="os-section">
+<div class="resume-container">
+  <h2 class="section-heading anim-item">RESUME</h2>
+  <div class="resume-preview anim-item">
+    <div class="resume-icon">📄</div>
+    <h3 style="margin-bottom:.3rem">Bonu Sai Chandra Mouli</h3>
+    <p style="color:var(--text2);font-size:.82rem;margin-bottom:.3rem">Software Engineer — Python | Django | REST APIs</p>
+    <p style="color:var(--text3);font-size:.72rem">PDF • Last Updated June 2026</p>
+  </div>
+  <div class="resume-actions anim-item">
+    <a href="BONU SAI CHANDRA MOULI RESUME.pdf" download class="btn-glass btn-primary">📥 Download PDF</a>
+    <a href="BONU SAI CHANDRA MOULI RESUME.pdf" target="_blank" class="btn-glass">👁️ Preview</a>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="section-contact" class="os-section">
+<div class="contact-container">
+  <h2 class="section-heading anim-item">CONTACT</h2>
+  <div id="contact-terminal" class="anim-item">
+    <div class="terminal-header"><div class="terminal-dot" style="background:#ff5f57"></div><div class="terminal-dot" style="background:#ffbd2e"></div><div class="terminal-dot" style="background:#28c840"></div><span class="terminal-title">bonu@portfolio ~ $</span></div>
+    <div class="terminal-output"></div>
+  </div>
+  <div class="contact-links anim-item">
+    <a href="mailto:saichandhramoulibonu@gmail.com" class="contact-link"><span>📧</span><span>Email Me</span></a>
+    <a href="tel:+916281458058" class="contact-link"><span>📱</span><span>+91 6281458058</span></a>
+    <a href="https://www.linkedin.com/in/bonu-s-5877a9272" target="_blank" class="contact-link"><span>🔗</span><span>LinkedIn</span></a>
+    <a href="https://github.com/SAIMOULIs" target="_blank" class="contact-link"><span>💻</span><span>GitHub</span></a>
+  </div>
+</div>
+</section>
+
+</main>
+
+<!-- INFO PANEL -->
+<aside id="info-panel">
+  <div class="info-content" id="info-home" style="display:block">
+    <div class="info-section-title">Quick Info</div>
+    <div class="info-block"><div class="info-status">Available for Hire</div></div>
+    <div class="info-block"><h4>Location</h4><p>India</p></div>
+    <div class="info-block"><h4>Specialization</h4><p>Python Backend Development</p></div>
+    <div class="info-block"><h4>Links</h4><p><a href="https://github.com/SAIMOULIs" target="_blank">GitHub ↗</a></p><p><a href="https://www.linkedin.com/in/bonu-s-5877a9272" target="_blank">LinkedIn ↗</a></p></div>
+  </div>
+  <div class="info-content" id="info-about"><div class="info-section-title">Education</div><div class="info-block"><h4>Degree</h4><p>B.Tech CSE</p><p style="color:var(--cyan)">82.46%</p></div><div class="info-block"><h4>Institution</h4><p>Lendi Institute of Engineering</p></div></div>
+  <div class="info-content" id="info-skills"><div class="info-section-title">Tech Stack</div><div class="info-block"><h4>Primary</h4><p>Python, Django, DRF</p></div><div class="info-block"><h4>Database</h4><p>MySQL, SQLite</p></div><div class="info-block"><h4>Total Skills</h4><p style="color:var(--cyan)">14+</p></div></div>
+  <div class="info-content" id="info-projects"><div class="info-section-title">Projects</div><div class="info-block"><h4>Total</h4><p style="color:var(--cyan)">4 Projects</p></div><div class="info-block"><h4>Focus</h4><p>Backend Systems, APIs, ML</p></div></div>
+  <div class="info-content" id="info-achievements"><div class="info-section-title">Highlights</div><div class="info-block"><h4>Best Rank</h4><p style="color:var(--gold)">Global #201</p></div><div class="info-block"><h4>Competition</h4><p>TCS CodeVita S13</p></div></div>
+  <div class="info-content" id="info-certs"><div class="info-section-title">Certifications</div><div class="info-block"><h4>Total</h4><p style="color:var(--cyan)">4 Certifications</p></div><div class="info-block"><h4>Latest</h4><p>Python Essentials 2</p></div></div>
+  <div class="info-content" id="info-coding"><div class="info-section-title">Coding</div><div class="info-block"><h4>Platform</h4><p><a href="https://github.com/SAIMOULIs" target="_blank">GitHub ↗</a></p></div><div class="info-block"><h4>Primary Language</h4><p>Python</p></div></div>
+  <div class="info-content" id="info-resume"><div class="info-section-title">Resume</div><div class="info-block"><h4>Format</h4><p>PDF</p></div><div class="info-block"><h4>Updated</h4><p>June 2026</p></div></div>
+  <div class="info-content" id="info-contact"><div class="info-section-title">Reach Out</div><div class="info-block"><div class="info-status">Online Now</div></div><div class="info-block"><h4>Response Time</h4><p>Within 24 hours</p></div></div>
+</aside>
+
+<!-- STATUS BAR -->
+<footer id="status-bar">
+  <div class="status-left">
+    <span>▓ BONU OS v1.0</span>
+    <span class="status-section-name" id="status-section">⌂ Home</span>
+  </div>
+  <div class="status-right">
+    <div class="status-social"><a href="https://github.com/SAIMOULIs" target="_blank">GitHub</a> <a href="https://www.linkedin.com/in/bonu-s-5877a9272" target="_blank">LinkedIn</a></div>
+    <span id="status-clock"></span>
+  </div>
+</footer>
+
+</div>
+
+<!-- PROJECT MODALS -->
+<div class="project-modal" id="project-modal-1">
+<div class="modal-content">
+  <button class="modal-close">✕</button>
+  <h2 class="section-heading anim-item">CareerPilot Pro</h2>
+  <div class="modal-section anim-item"><h4>Overview</h4><p>AI-powered career guidance platform providing resume analysis, career roadmaps, skill gap detection, and analytics dashboard.</p></div>
+  <div class="modal-section anim-item"><h4>Architecture</h4><div class="arch-flow"><span class="arch-node">Frontend</span><span class="arch-arrow">→</span><span class="arch-node">Django</span><span class="arch-arrow">→</span><span class="arch-node">REST API</span><span class="arch-arrow">→</span><span class="arch-node">MySQL</span></div></div>
+  <div class="modal-section anim-item"><h4>Key Features</h4><ul><li>Resume Analysis & Parsing</li><li>Personalized Career Roadmaps</li><li>Skill Gap Analysis</li><li>Analytics Dashboard</li><li>Progress Tracking</li></ul></div>
+</div>
+</div>
+<div class="project-modal" id="project-modal-2">
+<div class="modal-content">
+  <button class="modal-close">✕</button>
+  <h2 class="section-heading anim-item">Placement Eligibility System</h2>
+  <div class="modal-section anim-item"><h4>Overview</h4><p>RESTful API backend automating placement eligibility screening for 500+ students, eliminating manual Excel-based shortlisting.</p></div>
+  <div class="modal-section anim-item"><h4>Impact</h4><div class="project-metrics" style="justify-content:center"><div class="metric"><div class="metric-value">70%</div><div class="metric-label">Reduced Manual Effort</div></div><div class="metric"><div class="metric-value">90%</div><div class="metric-label">Screening Accuracy</div></div><div class="metric"><div class="metric-value">40%</div><div class="metric-label">Faster Queries</div></div></div></div>
+  <div class="modal-section anim-item"><h4>Key Features</h4><ul><li>JWT Authentication & RBAC</li><li>Rule-based Eligibility Filtering</li><li>Optimized MySQL Queries</li><li>REST API Architecture</li><li>Automated Shortlisting</li></ul></div>
+</div>
+</div>
+<div class="project-modal" id="project-modal-3">
+<div class="modal-content">
+  <button class="modal-close">✕</button>
+  <h2 class="section-heading anim-item">Hospital Management System</h2>
+  <div class="modal-section anim-item"><h4>Overview</h4><p>Full-stack system with Patient, Doctor, and Appointment modules automating healthcare workflows across three departments.</p></div>
+  <div class="modal-section anim-item"><h4>Key Features</h4><ul><li>Patient Management</li><li>Doctor Management</li><li>Appointment Scheduling</li><li>Role-Based Access Control</li><li>Search & Filter with Normalized DB</li></ul></div>
+</div>
+</div>
+<div class="project-modal" id="project-modal-4">
+<div class="modal-content">
+  <button class="modal-close">✕</button>
+  <h2 class="section-heading anim-item">Heart Failure Prediction</h2>
+  <div class="modal-section anim-item"><h4>Overview</h4><p>Clinical Decision Support System using Machine Learning for heart failure survival prediction with real-time risk assessment.</p></div>
+  <div class="modal-section anim-item"><h4>Key Features</h4><ul><li>ML Prediction Model</li><li>Clinical Data Validation</li><li>Risk Assessment Dashboard</li><li>Patient Analytics</li><li>PDF Report Generation</li></ul></div>
+</div>
+</div>
+
+<!-- CERT MODAL -->
+<div class="project-modal" id="cert-modal">
+<div class="modal-content" style="text-align:center;max-width:750px">
+  <button class="modal-close">✕</button>
+  <div style="font-size:2.5rem;margin-bottom:.5rem">📜</div>
+  <h3 class="cert-modal-title"></h3>
+  <p class="cert-modal-issuer"></p>
+  <p class="cert-modal-date"></p>
+  <div class="cert-preview-wrap" style="margin:1rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--glass-border);background:rgba(255,255,255,.02)">
+    <iframe class="cert-preview-iframe" style="width:100%;height:420px;border:none"></iframe>
+  </div>
+  <div style="display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap">
+    <a class="btn-glass btn-primary cert-download-btn" download>📥 Download</a>
+    <a class="btn-glass cert-preview-link" target="_blank">🔗 Open Full View</a>
+  </div>
+</div>
+</div>
+
+<!-- ACHIEVEMENT CERT MODAL -->
+<div class="project-modal" id="achieve-cert-modal">
+<div class="modal-content" style="text-align:center;max-width:750px">
+  <button class="modal-close" onclick="this.closest('.project-modal').classList.remove('active')">✕</button>
+  <div style="font-size:2.5rem;margin-bottom:.5rem">🏆</div>
+  <h3 style="color:var(--gold);margin-bottom:.3rem">TCS CodeVita Season 13</h3>
+  <p style="color:var(--text2);font-size:.82rem">Global Rank 201 — Certificate of Achievement</p>
+  <div style="margin:1rem 0;border-radius:10px;overflow:hidden;border:1px solid rgba(255,215,0,.15);background:rgba(255,255,255,.02)">
+    <iframe src="TCS_CodeVita_Season13_saichandramouli.pdf" style="width:100%;height:420px;border:none"></iframe>
+  </div>
+  <div style="display:flex;gap:.6rem;justify-content:center">
+    <a href="TCS_CodeVita_Season13_saichandramouli.pdf" download class="btn-glass btn-primary">📥 Download</a>
+    <a href="TCS_CodeVita_Season13_saichandramouli.pdf" target="_blank" class="btn-glass">🔗 Open Full View</a>
+  </div>
+</div>
+</div>
+
+<script src="js/particles.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/app.js"></script>
+<script>
+// Contrib grid
+const g=document.getElementById('contrib-grid');
+if(g){for(let i=0;i<100;i++){const c=document.createElement('div');c.className='contrib-cell';const v=Math.random();c.style.background=v>.7?'rgba(0,212,255,'+(v*.5)+')':v>.4?'rgba(0,212,255,0.1)':'rgba(255,255,255,0.03)';g.appendChild(c)}}
+// Status section update
+const navItems=document.querySelectorAll('.nav-item');
+const statusEl=document.getElementById('status-section');
+const labels={home:'⌂ Home',about:'👤 About',skills:'⚡ Skills',projects:'🚀 Projects',achievements:'🏆 Awards',certs:'📜 Certs',coding:'💻 Code',resume:'📄 Resume',contact:'📞 Contact'};
+navItems.forEach(n=>n.addEventListener('click',()=>{if(statusEl)statusEl.textContent=labels[n.dataset.section]||n.dataset.section}));
+</script>
+</body>
+</html>
